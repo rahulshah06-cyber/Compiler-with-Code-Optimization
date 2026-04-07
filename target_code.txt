@@ -1,0 +1,24 @@
+; Generated Assembly Code
+; ========================
+
+section .data
+    msg db 'Output: ', 0
+
+section .text
+    global _start
+    extern printf
+
+main:
+; print "Hello, World!"
+    mov edi, msg
+    mov eax, ["Hello, World!"]
+    mov esi, eax        ; second argument
+    xor eax, eax        ; clear eax
+    call printf
+; return 0
+    mov eax, 0
+
+; End of program
+    mov eax, 60        ; syscall exit
+    xor edi, edi       ; exit code 0
+    syscall

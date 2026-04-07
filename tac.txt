@@ -1,0 +1,6 @@
+=== THREE-ADDRESS CODE ===
+Total instructions: 3
+
+[0] label | arg1: main | arg2:  | result: 
+[1] print | arg1: "Hello, World!" | arg2:  | result: 
+[2] return | arg1: 0 | arg2:  | result: 

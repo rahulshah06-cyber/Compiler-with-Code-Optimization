@@ -1,0 +1,25 @@
+=== TOKENS ===
+Total tokens: 22
+
+Type: IDENTIFIER | Value: include | Line: 1 | Col: 2
+Type: LT | Value: < | Line: 1 | Col: 9
+Type: IDENTIFIER | Value: stdio | Line: 1 | Col: 10
+Type: IDENTIFIER | Value: h | Line: 1 | Col: 16
+Type: GT | Value: > | Line: 1 | Col: 17
+Type: int | Value: int | Line: 3 | Col: 1
+Type: IDENTIFIER | Value: main | Line: 3 | Col: 4
+Type: LPAREN | Value: ( | Line: 3 | Col: 8
+Type: RPAREN | Value: ) | Line: 3 | Col: 9
+Type: LBRACE | Value: { | Line: 3 | Col: 10
+Type: IDENTIFIER | Value: printf | Line: 4 | Col: 1
+Type: LPAREN | Value: ( | Line: 4 | Col: 7
+Type: IDENTIFIER | Value: Hello | Line: 4 | Col: 9
+Type: COMMA | Value: , | Line: 4 | Col: 14
+Type: IDENTIFIER | Value: World | Line: 4 | Col: 15
+Type: NOT | Value: ! | Line: 4 | Col: 20
+Type: RPAREN | Value: ) | Line: 4 | Col: 22
+Type: SEMICOLON | Value: ; | Line: 4 | Col: 23
+Type: return | Value: return | Line: 5 | Col: 1
+Type: NUMBER | Value: 0 | Line: 5 | Col: 7
+Type: SEMICOLON | Value: ; | Line: 5 | Col: 8
+Type: RBRACE | Value: } | Line: 6 | Col: 1
